@@ -2,8 +2,7 @@
 
 Cybersecurity Expert · SOC Analyst · Full Stack Developer · Network Security Specialist
 
-[Email](mailto:mehedi@zain-technologies.com) · [LinkedIn](https://www.linkedin.com/in/mehedi-hossain) · [Portfolio](https://mehedihossain95.github.io) · [Twitter](https://twitter.com/mhbabo95)
-
+[Email](mailto:mhbabo95@gmail.com.com) · [LinkedIn](https://www.linkedin.com/in/mehedi95) · [Portfolio](https://mehedihossain95.github.io) · [X](https://x.com/mhbabo95)
 ---
 
 ## 🚀 About Me
