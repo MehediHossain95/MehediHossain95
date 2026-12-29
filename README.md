@@ -1,29 +1,22 @@
 # Mehedi Hossain
 
-**Founder & CTO at Zain Technologies** · Kuwait
+I work on networks, Linux servers and application security. At Zain Technologies I also build software for hospitals.
 
-I build healthcare software and AI assistants. My background is in security operations and networking. I care about what happens when a busy clinician switches patients, a service drops offline or an automated recommendation needs a second look.
+I keep notes on the problems I’d rather not have to figure out twice.
 
-[Portfolio](https://mehedihossain95.github.io/) · [LinkedIn](https://www.linkedin.com/in/mehedi95/) · [Email](mailto:mhbabo95@outlook.com)
+## From my notebook
 
-## Selected work
+- [Carbonio and Zimbra](https://github.com/MehediHossain95/Zextras-Carbonio-Zimbra-Let-s-Encrypt-Certificate-Deployment-Automation-Fix) — A certificate renewed successfully, but the mail server rejected its chain.
+- [Linux storage](https://github.com/MehediHossain95/Linux) — Where to look when the disk has grown but the filesystem hasn’t.
+- [Docker volumes](https://github.com/MehediHossain95/docker-volumes-guide) — How a bind mount changes what a container sees.
+- [Carbonio service troubleshooting](https://github.com/MehediHossain95/Mail-Server) — Notes on permissions, file watches and service startup.
 
-| Project | Engineering question | Explore |
-| --- | --- | --- |
-| ZAIN HMS | How do you keep an old response from appearing in a new patient’s chart? | [Session isolation](https://mehedihossain95.github.io/projects/zain-hms/) |
-| ZAIN AI Copilot | How do streaming text, safety checks and human review fit together? | [AI workflow](https://mehedihossain95.github.io/projects/ai-copilot/) |
-| DhakaCart | Can you rebuild the deployment from the repository? | [Reliability study](https://mehedihossain95.github.io/projects/dhakacart/) · [Source](https://github.com/MehediHossain95/DhakaCart-E-Commerce-Reliability-Challenge) |
+## Software projects
 
-The two ZAIN projects are private. Their case studies describe design decisions without exposing patient records or internal systems.
+| Project | What I worked on |
+| --- | --- |
+| [DhakaCart](https://github.com/MehediHossain95/DhakaCart-E-Commerce-Reliability-Challenge) | A deployment exercise with AWS, Terraform, Docker and GitHub Actions |
+| [ZAIN HMS](https://mehedihossain95.github.io/projects/zain-hms/) | Keeping a late response from one patient’s session out of another patient’s chart |
+| [ZAIN AI Copilot](https://mehedihossain95.github.io/projects/ai-copilot/) | Handling partial responses, safety warnings and clinical review |
 
-## Tools I use
-
-- **Applications** — Python, Django, PostgreSQL, WebSockets and Alpine.js
-- **Applied AI** — LangGraph, role-aware assistants and human review
-- **Infrastructure** — Docker, Terraform, AWS, Jenkins and GitHub Actions
-
-## Engineering notes
-
-- [Docker volumes, bind mounts and storage](https://github.com/MehediHossain95/docker-volumes-guide)
-- [DevOps learning resources](https://github.com/MehediHossain95/DevOps)
-- [How this portfolio is built and tested](https://github.com/MehediHossain95/MehediHossain95.github.io)
+[Portfolio](https://mehedihossain95.github.io/) · [LinkedIn](https://www.linkedin.com/in/mehedi95/) · [mhbabo95@outlook.com](mailto:mhbabo95@outlook.com)
