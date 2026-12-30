@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908 284" font-family="monospace" font-size="17">
+    <title>Private and restricted contributions through 29 December 2026</title>
+    <desc>Jan 4, Feb 2, Mar 4, Apr 65, May 52, Jun 20, Jul 177, Aug 440, Sep 625, Oct 494, Nov 717, Dec 1044</desc>
+    <rect width="908" height="284" rx="10" fill="#f6f9fc"/>
+    <text x="28" y="38" fill="#006d80" font-weight="bold">MONTHLY CONTRIBUTIONS</text>
+    <text x="880" y="38" text-anchor="end" fill="#4b6171">Through 29 December 2026</text>
+    <path d="M24 88H884 M24 160H884 M24 232H884" stroke="#cfdee6"/>
+    <g text-anchor="middle"><g transform="translate(58 0)">
+      <rect x="-21" y="231.44827586206895" width="42" height="0.5517241379310345" rx="3" fill="#006d80"/>
+      <text y="220.44827586206895" fill="#0b1822">4</text>
+      <text y="260" fill="#4b6171">Jan</text>
+    </g><g transform="translate(130 0)">
+      <rect x="-21" y="231.72413793103448" width="42" height="0.27586206896551724" rx="3" fill="#006d80"/>
+      <text y="220.72413793103448" fill="#0b1822">2</text>
+      <text y="260" fill="#4b6171">Feb</text>
+    </g><g transform="translate(202 0)">
+      <rect x="-21" y="231.44827586206895" width="42" height="0.5517241379310345" rx="3" fill="#006d80"/>
+      <text y="220.44827586206895" fill="#0b1822">4</text>
+      <text y="260" fill="#4b6171">Mar</text>
+    </g><g transform="translate(274 0)">
+      <rect x="-21" y="223.0344827586207" width="42" height="8.96551724137931" rx="3" fill="#006d80"/>
+      <text y="212.0344827586207" fill="#0b1822">65</text>
+      <text y="260" fill="#4b6171">Apr</text>
+    </g><g transform="translate(346 0)">
+      <rect x="-21" y="224.82758620689654" width="42" height="7.172413793103448" rx="3" fill="#006d80"/>
+      <text y="213.82758620689654" fill="#0b1822">52</text>
+      <text y="260" fill="#4b6171">May</text>
+    </g><g transform="translate(418 0)">
+      <rect x="-21" y="229.24137931034483" width="42" height="2.7586206896551726" rx="3" fill="#006d80"/>
+      <text y="218.24137931034483" fill="#0b1822">20</text>
+      <text y="260" fill="#4b6171">Jun</text>
+    </g><g transform="translate(490 0)">
+      <rect x="-21" y="207.58620689655172" width="42" height="24.413793103448278" rx="3" fill="#006d80"/>
+      <text y="196.58620689655172" fill="#0b1822">177</text>
+      <text y="260" fill="#4b6171">Jul</text>
+    </g><g transform="translate(562 0)">
+      <rect x="-21" y="171.31034482758622" width="42" height="60.689655172413794" rx="3" fill="#006d80"/>
+      <text y="160.31034482758622" fill="#0b1822">440</text>
+      <text y="260" fill="#4b6171">Aug</text>
+    </g><g transform="translate(634 0)">
+      <rect x="-21" y="145.79310344827587" width="42" height="86.20689655172414" rx="3" fill="#006d80"/>
+      <text y="134.79310344827587" fill="#0b1822">625</text>
+      <text y="260" fill="#4b6171">Sep</text>
+    </g><g transform="translate(706 0)">
+      <rect x="-21" y="163.86206896551724" width="42" height="68.13793103448276" rx="3" fill="#006d80"/>
+      <text y="152.86206896551724" fill="#0b1822">494</text>
+      <text y="260" fill="#4b6171">Oct</text>
+    </g><g transform="translate(778 0)">
+      <rect x="-21" y="133.10344827586206" width="42" height="98.89655172413794" rx="3" fill="#006d80"/>
+      <text y="122.10344827586206" fill="#0b1822">717</text>
+      <text y="260" fill="#4b6171">Nov</text>
+    </g><g transform="translate(850 0)">
+      <rect x="-21" y="88" width="42" height="144" rx="3" fill="#006d80"/>
+      <text y="77" fill="#0b1822">1044</text>
+      <text y="260" fill="#4b6171">Dec</text>
+    </g></g>
+  </svg>
