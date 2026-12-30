@@ -72,7 +72,7 @@ These totals update weekly and include eligible contributions to organization re
 **Private repositories at Zain Technologies**
 
 <!-- project-names:start -->
-`Military-OK-Report` · `SharePoint-For-Digital-Workplace` · `Telecom-Service-Portal` · `ZAIN-AI-Copilot` · `ZAIN-Corporate-Website` · `ZAIN-HMS` · `ZAIN-HMS-Website` · `ZAIN-License-Server` · `ZAIN-Patient-Portal` · `ZAINGUARD` · `demo-repository` · `zain-hms-grafana`
+`SharePoint-For-Digital-Workplace` · `Telecom-Service-Portal` · `ZAIN-AI-Copilot` · `ZAIN-Corporate-Website` · `ZAIN-HMS` · `ZAIN-HMS-Website` · `ZAIN-License-Server` · `ZAIN-Patient-Portal` · `ZAINGUARD` · · `zain-hms-grafana`
 <!-- project-names:end -->
 
 ## Public GitHub activity
