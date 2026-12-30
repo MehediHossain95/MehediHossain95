@@ -21,24 +21,53 @@ A mail server can keep serving an old certificate after a successful renewal. I 
 
 ## Selected projects
 
+<img src="assets/workflows.svg" width="100%" alt="Monitoring lab from packet capture to investigation, DhakaCart from cloud infrastructure to Nginx, and mail certificates from renewal to client verification">
+
+### Security, infrastructure and applications
+
 - [**Security Onion on bare metal**](https://mehedihossain95.github.io/projects/monitoring/) · A standalone monitoring lab on a Dell PowerEdge server and the trade-offs of sharing one host for capture, storage and search.
 - [**DhakaCart**](https://github.com/MehediHossain95/DhakaCart-E-Commerce-Reliability-Challenge) · An e-commerce deployment exercise using Terraform, AWS, Docker Compose, Nginx and GitHub Actions.
 - [**Certificate automation**](https://mehedihossain95.github.io/projects/mail/) · Preparing a certificate chain, deploying it to Carbonio or Zimbra and checking what reaches the client.
 - **Clinical software** · **[ZAIN HMS](https://mehedihossain95.github.io/projects/zain-hms/)** handles late responses when a user switches sessions. **[ZAIN AI Copilot](https://mehedihossain95.github.io/projects/ai-copilot/)** keeps streamed drafts, safety warnings and clinical review separate.
 
+### Linux and containers
+
+- [**Linux storage**](https://mehedihossain95.github.io/projects/linux/) · Expanding a disk and checking that the filesystem can use the extra space.
+- [**Docker volumes**](https://mehedihossain95.github.io/projects/docker/) · Keeping application data when a container is replaced.
+
 ## Tools I use
 
 **Detection and response**<br>
+<img src="assets/security.svg" alt="Splunk, Elastic Stack, Wireshark, Fortinet and OPNsense"><br>
 Microsoft Sentinel, Defender XDR, Splunk, Elastic Stack, Wireshark, Security Onion and Tenable
 
 **Networks and servers**<br>
+<img src="assets/network.svg" alt="Cisco, MikroTik, Linux and Nginx"><br>
 Fortinet, Cisco, MikroTik, OPNsense, Barracuda, Linux, Windows Server, Microsoft 365 and Nginx
 
 **Delivery and observability**<br>
+<img src="assets/cloud.svg" alt="AWS, Azure, Terraform, Ansible, Docker, Kubernetes, Jenkins, GitHub Actions, Prometheus and Grafana"><br>
 AWS, Azure, Terraform, Ansible, Docker, Kubernetes, Jenkins, GitHub Actions, Prometheus and Grafana
 
 **Application development**<br>
+<img src="assets/code.svg" alt="Python, Django, Flask, PostgreSQL, JavaScript and Bash"><br>
 Python, Django, Flask, REST APIs, PostgreSQL, JavaScript and Bash
+
+## Public GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
+  <img src="assets/activity-dark.svg" width="100%" alt="Monthly commit calendar, cumulative activity and language use across eight selected public projects">
+</picture>
+
+<details>
+<summary>How to read the charts</summary>
+
+Each column in the 3D calendar represents a month. The taller the block, the more commits I authored that month. The line tracks my running total. Both charts end at my latest commit in the selected projects.
+
+The weekly update counts commits on the default branches of [eight public repositories](scripts/activity.mjs), using UTC author dates. Language bars show how many of those repositories contain each language, based on GitHub’s classification. A project can count toward several languages.
+
+</details>
 
 ## Certifications and training
 
