@@ -60,6 +60,8 @@ Python, Django, Flask, REST APIs, PostgreSQL, JavaScript and Bash
 
 From 1 January to 29 December 2026, GitHub recorded **3,719 contributions** across my work, including **3,644 private or restricted contributions**.
 
+These totals update weekly and include eligible contributions to organization repositories. GitHub groups private and restricted work into one count.
+
 ## Public GitHub activity
 
 <picture>
