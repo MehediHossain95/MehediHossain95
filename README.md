@@ -69,9 +69,11 @@ These totals update weekly and include eligible contributions to organization re
   <img src="assets/restricted-light.svg" width="100%" alt="Monthly private and restricted GitHub contributions across my account">
 </picture>
 
-**Selected private projects at Zain Technologies**
+**Private repositories at Zain Technologies**
 
-`ZAIN-HMS` · `ZAIN-Patient-Portal` · `ZAIN-AI-Copilot` · `ZAINGUARD` · `Telecom-Service-Portal` · `SharePoint-For-Digital-Workplace` · `ZAIN-HMS-Website` · `ZAIN-Corporate-Website`
+<!-- project-names:start -->
+`Military-OK-Report` · `SharePoint-For-Digital-Workplace` · `Telecom-Service-Portal` · `ZAIN-AI-Copilot` · `ZAIN-Corporate-Website` · `ZAIN-HMS` · `ZAIN-HMS-Website` · `ZAIN-License-Server` · `ZAIN-Patient-Portal` · `ZAINGUARD` · `demo-repository` · `zain-hms-grafana`
+<!-- project-names:end -->
 
 ## Public GitHub activity
 
