@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="908" height="276" viewBox="0 0 908 276" role="img" aria-labelledby="title">
-<title id="title">From network events to alerts, infrastructure to web traffic, and certificate renewal to client validation</title>
+<title id="title">From network events to alerts, infrastructure to web traffic, and server installation to TLS maintenance</title>
 <rect width="908" height="276" fill="#0b1016" rx="16"/>
 <path d="M24 94H884M24 182H884" stroke="#25303a"/>
 <g font-family="Arial, Helvetica, sans-serif">
@@ -29,11 +29,11 @@
 <path d="M1 5h26v18H1ZM2 6l12 10L26 6" transform="translate(26 -14)" stroke="#40dfed" stroke-width="2" fill="none" stroke-linejoin="round"/>
 <text x="66" y="6" fill="#f1f6fa" font-weight="bold" font-size="18">Mail server</text>
 <rect x="221" y="-24" width="196" height="48" rx="6" fill="#121d26" stroke="#314452"/>
-<text x="319" y="6" fill="#dcf3fc" font-size="17" text-anchor="middle">Renew with Certbot</text>
+<text x="319" y="6" fill="#dcf3fc" font-size="17" text-anchor="middle">Install the server</text>
 <rect x="452" y="-24" width="196" height="48" rx="6" fill="#121d26" stroke="#314452"/>
-<text x="550" y="6" fill="#dcf3fc" font-size="17" text-anchor="middle">Install the chain</text>
+<text x="550" y="6" fill="#dcf3fc" font-size="17" text-anchor="middle">Start mail services</text>
 <rect x="683" y="-24" width="196" height="48" rx="6" fill="#121d26" stroke="#314452"/>
-<text x="781" y="6" fill="#dcf3fc" font-size="17" text-anchor="middle">Verify as a client</text>
+<text x="781" y="6" fill="#dcf3fc" font-size="17" text-anchor="middle">Automate TLS</text>
 <path d="M417 0h35m-8-6 7 6-7 6M648 0h35m-8-6 7 6-7 6" fill="none" stroke="#40dfed" stroke-width="1.6"/>
 </g>
 </g></svg>

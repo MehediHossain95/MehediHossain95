@@ -8,6 +8,8 @@
 
 I started in network administration. These days I investigate security alerts, automate Linux deployments and build web applications in Python. I’m also the founder of **[Zain Technologies](https://zaintechnologiesltd.github.io/)**.
 
+I installed a complete mail server and worked on service startup, file permissions and TLS maintenance.
+
 A mail server can keep serving an old certificate after a successful renewal. I wrote a **[Certbot deployment hook](https://github.com/MehediHossain95/Zextras-Carbonio-Zimbra-Let-s-Encrypt-Certificate-Deployment-Automation-Fix)** to install the new chain and check what the mail client actually sees.
 
 [Portfolio](https://mehedihossain95.github.io/) · [LinkedIn](https://www.linkedin.com/in/mehedi95/) · [Medium](https://medium.com/@mdmehedihossain) · [mhbabo95@outlook.com](mailto:mhbabo95@outlook.com)
@@ -21,12 +23,13 @@ A mail server can keep serving an old certificate after a successful renewal. I 
 
 ## Selected projects
 
-<img src="assets/workflows.svg" width="100%" alt="Monitoring lab from packet capture to investigation, DhakaCart from cloud infrastructure to Nginx, and mail certificates from renewal to client verification">
+<img src="assets/workflows.svg" width="100%" alt="Monitoring lab from packet capture to investigation, DhakaCart from cloud infrastructure to Nginx, and mail server installation through TLS maintenance">
 
 ### Security, infrastructure and applications
 
 - [**Security Onion on bare metal**](https://mehedihossain95.github.io/projects/monitoring/) · A standalone monitoring lab on a Dell PowerEdge server and the trade-offs of sharing one host for capture, storage and search.
 - [**DhakaCart**](https://github.com/MehediHossain95/DhakaCart-E-Commerce-Reliability-Challenge) · An e-commerce deployment exercise using Terraform, AWS, Docker Compose, Nginx and GitHub Actions.
+- [**Mail server installation and operations**](https://mehedihossain95.github.io/projects/mail/) · Full server installation, [Carbonio permissions and service startup](https://github.com/MehediHossain95/Mail-Server), and ongoing maintenance.
 - [**Certificate automation**](https://mehedihossain95.github.io/projects/mail/) · Preparing a certificate chain, deploying it to Carbonio or Zimbra and checking what reaches the client.
 - **Clinical software** · **[ZAIN HMS](https://mehedihossain95.github.io/projects/zain-hms/)** handles late responses when a user switches sessions. **[ZAIN AI Copilot](https://mehedihossain95.github.io/projects/ai-copilot/)** keeps streamed drafts, safety warnings and clinical review separate.
 
@@ -52,6 +55,10 @@ AWS, Azure, Terraform, Ansible, Docker, Kubernetes, Jenkins, GitHub Actions, Pro
 **Application development**<br>
 <img src="assets/code.svg" alt="Python, Django, Flask, PostgreSQL, JavaScript and Bash"><br>
 Python, Django, Flask, REST APIs, PostgreSQL, JavaScript and Bash
+
+## GitHub contributions
+
+From 1 January to 29 December 2026, GitHub recorded **3,719 contributions** across my work, including **3,644 private or restricted contributions**.
 
 ## Public GitHub activity
 
