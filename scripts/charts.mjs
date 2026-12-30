@@ -4,6 +4,29 @@ const palettes = {
   light: ['#f6f9fc','#0b1822','#4b6171','#cfdee6','#006d80','#d0e2ea','#aec5d0','#91abb8','#d1eff3'],
 };
 
+export function renderRestricted(values, date, theme) {
+  const [bg, ink, soft, rule, accent] = palettes[theme];
+  const peak = Math.max(1, ...values);
+  const bars = values.map((n, i) => {
+    const x = 58 + i * 72;
+    const h = 144 * n / peak;
+    return `<g transform="translate(${x} 0)">
+      <rect x="-21" y="${232-h}" width="42" height="${h}" rx="3" fill="${accent}"/>
+      <text y="${221-h}" fill="${ink}">${n}</text>
+      <text y="260" fill="${soft}">${months[i]}</text>
+    </g>`;
+  });
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908 284" font-family="monospace" font-size="17">
+    <title>Private and restricted contributions through ${date}</title>
+    <desc>${values.map((v,i) => months[i] + ' ' + v).join(', ')}</desc>
+    <rect width="908" height="284" rx="10" fill="${bg}"/>
+    <text x="28" y="38" fill="${accent}" font-weight="bold">MONTHLY CONTRIBUTIONS</text>
+    <text x="880" y="38" text-anchor="end" fill="${soft}">Through ${date}</text>
+    <path d="M24 88H884 M24 160H884 M24 232H884" stroke="${rule}"/>
+    <g text-anchor="middle">${bars.join('')}</g>
+  </svg>\n`;
+}
+
 export function render({ days, active, languages }, theme) {
   const [bg, ink, soft, rule, accent, idle, left, right, tint] = palettes[theme];
   const dates = [...days.keys()].sort();

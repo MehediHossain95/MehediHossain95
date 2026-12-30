@@ -36,7 +36,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [[ "${{ steps.totals.outcome }}" == success ]]; then
-            git add -- README.md assets/contributions.json
+            git add -- README.md assets/contributions.json assets/restricted-dark.svg assets/restricted-light.svg
           fi
           if [[ "${{ steps.charts.outcome }}" == success ]]; then
             git add -- assets/activity-dark.svg assets/activity-light.svg

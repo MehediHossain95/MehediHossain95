@@ -62,6 +62,17 @@ From 1 January to 29 December 2026, GitHub recorded **3,719 contributions** acro
 
 These totals update weekly and include eligible contributions to organization repositories. GitHub groups private and restricted work into one count.
 
+### Private and restricted activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/restricted-dark.svg">
+  <img src="assets/restricted-light.svg" width="100%" alt="Monthly private and restricted GitHub contributions across my account">
+</picture>
+
+**Selected private projects at Zain Technologies**
+
+`ZAIN-HMS` · `ZAIN-Patient-Portal` · `ZAIN-AI-Copilot` · `ZAINGUARD` · `Telecom-Service-Portal` · `SharePoint-For-Digital-Workplace` · `ZAIN-HMS-Website` · `ZAIN-Corporate-Website`
+
 ## Public GitHub activity
 
 <picture>
