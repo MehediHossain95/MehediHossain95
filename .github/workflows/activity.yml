@@ -21,15 +21,31 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Read account contribution counts
+        id: totals
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/totals.mjs
       - name: Read public aggregates without credentials
+        id: charts
+        continue-on-error: true
         run: node scripts/activity.mjs
-      - name: Publish only the two charts
+      - name: Publish successful updates
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -- assets/activity-dark.svg assets/activity-light.svg
+          if [[ "${{ steps.totals.outcome }}" == success ]]; then
+            git add -- README.md assets/contributions.json
+          fi
+          if [[ "${{ steps.charts.outcome }}" == success ]]; then
+            git add -- assets/activity-dark.svg assets/activity-light.svg
+          fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh public activity charts'
+          git commit -m 'Refresh contribution counts and public activity'
           git -c credential.helper='!gh auth git-credential' push origin HEAD:main
+      - name: Report incomplete refresh
+        if: steps.totals.outcome != 'success' || steps.charts.outcome != 'success'
+        run: exit 1
